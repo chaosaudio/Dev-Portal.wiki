@@ -295,7 +295,7 @@ And now the really interesting ones!
 
 ## Installation
 
-Assuming you actually _did_ what it says above, you will now have a zip file somewhere sensible on your computer. The next steps are then straightforward:
+Assuming you actually _did_ what it says above, you will now have a zip file somewhere sensible on your computer. The next steps are then straightforward ... if you have some kind of UNIX shell command line available to you: Linux, Mac, Windows with [WSL](https://learn.microsoft.com/en-us/windows/wsl/install), Windows with MSYS/MinGW or Cygwin installed ... or even the pedal itself (see the section after).
 
 * Unzip it somewhere sensible (it's best if that somewhere is a new folder)
 * Bring up a terminal/console window with that "somewhere sensible" as its working directory
@@ -308,3 +308,18 @@ Assuming that all went well, your effect is now installed on your Stratus under 
 If that _didn't_ go well, take a look at the **README.txt** file that is delivered with the installer, which explains more about how the installer works and how to fix common things that might go wrong.
 
 That's the easy way, then. Next we'll cover more flexible but more complex ways to develop and install effects.
+
+### Installation on directly on the pedal
+There are MYRIAD ways to do this - the README.txt file covers some, but I'm going to cover the absolute friendliest that I have come across.
+It requires a browser that can install [this extension](https://chromewebstore.google.com/detail/secure-shell/iodihamcpbpeioajjeobimgagajmlibd) - i.e. Chromium-based. If that isn't your case, look for an extension that provides SSH and SFTP/SCP features, and adapt the following to that.
+
+So, 
+
+* Install whatever extension you are going for. I'm assuming "Secure Shell" for Chrome. Make sure that, in the extension settings, set select **URI Handlers** and click the **Register protocol handlers** button:
+  
+  ![image](https://github.com/chaosaudio/Dev-Portal/assets/12625370/709948c3-97ca-49f9-9d74-66bb60c5c665)
+
+* Connect your pedal to your computer via USB
+* Click [here](sftp://root@stratus.local), and enter the Stratus password when prompted
+* A screen will appear that should look like this:
+  
