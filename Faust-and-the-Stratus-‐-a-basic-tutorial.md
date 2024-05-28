@@ -271,7 +271,7 @@ It's a _bit_ daunting but hopefully, this'll make it clearer:
   
   ![image](https://github.com/chaosaudio/Dev-Portal/assets/12625370/b256988e-8cb8-4f21-a2e2-3681146deff1)
 
-  and then change the input values of the knobs to hear your effect's take ... effect. 
+  and then change the input values of the knobs to hear your effect take ... effect. 
 
   You can drop audio files onto the audio player to use different sounds. Because this is a bass effect, I recorded myself playing a bassline that covered the dynamic ranges I was interested in and then looped that in the audio player to see if what I got was what I expected (no I'm _not_ sharing that audio with you - there is a reason I have a tee-shirt that proclaims me "World's _OKest_ Bass Player"!)
 
