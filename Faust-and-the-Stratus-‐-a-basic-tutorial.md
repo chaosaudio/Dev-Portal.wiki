@@ -253,7 +253,7 @@ And that's it, really - the other two functions follow the same pattern. The `9 
 
 So, there you have it - a Faust DSP file that is ready to compile and use as a Stratus effect. Onto that compilation, then!
 
-# Building and Installing - the EASY way
+# Building/Installing - the EASY way
 There are a few ways that you can advance from this point, but we're going to start with the absolute most straightforward way:
 
 ## The ... "do something with my DSP" ... panel in the IDE
