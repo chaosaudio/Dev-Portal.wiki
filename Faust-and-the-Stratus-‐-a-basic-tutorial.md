@@ -320,6 +320,6 @@ So,
   ![image](https://github.com/chaosaudio/Dev-Portal/assets/12625370/709948c3-97ca-49f9-9d74-66bb60c5c665)
 
 * Connect your pedal to your computer via USB
-* Click [here](sftp://root@stratus.local), and enter the Stratus password when prompted
+* Copy this URL sftp://root@stratus.local to the browser address bar, hit enter, and enter the Stratus password when prompted
 * A screen will appear that should look like this:
   
