@@ -309,17 +309,11 @@ If that _didn't_ go well, take a look at the **README.txt** file that is deliver
 
 That's the easy way, then. Next we'll cover more flexible but more complex ways to develop and install effects.
 
-### Installation on directly on the pedal
-There are MYRIAD ways to do this - the README.txt file covers some, but I'm going to cover the absolute friendliest that I have come across.
-It requires a browser that can install [this extension](https://chromewebstore.google.com/detail/secure-shell/iodihamcpbpeioajjeobimgagajmlibd) - i.e. Chromium-based. If that isn't your case, look for an extension that provides SSH and SFTP/SCP features, and adapt the following to that.
+### Installation directly on the pedal
+If you want to build and install directly on the pedal rather than from your local computer, it is a _bit_ more complicated but not overly-so. The process is described in the README.txt file delivered with the installer and boils down to:
 
-So, 
-
-* Install whatever extension you are going for. I'm assuming "Secure Shell" for Chrome. Make sure that, in the extension settings, set select **URI Handlers** and click the **Register protocol handlers** button:
-  
-  ![image](https://github.com/chaosaudio/Dev-Portal/assets/12625370/709948c3-97ca-49f9-9d74-66bb60c5c665)
-
-* Connect your pedal to your computer via USB
-* Copy this URL sftp://root@stratus.local to the browser address bar, hit enter, and enter the Stratus password when prompted
-* A screen will appear that should look like this:
-  
+* Connect your pedal to the computer
+* Copy the installer zip file to the pedal via SFTP or SCP
+* Start an Secure Shell command line session from your computer to the pedal
+* Unzip the installer zip file somewhere sensible
+* Run the `install.sh` script
