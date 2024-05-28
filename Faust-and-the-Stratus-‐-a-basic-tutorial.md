@@ -252,3 +252,59 @@ live_blend(O) =            hslider("[%O]Blend[style:knob][stratus:%O]", 0.5, 0, 
 And that's it, really - the other two functions follow the same pattern. The `9 Knob` versions are exactly the same but with the value scaling that I previously described. For details of the `hslider` arguments and the other UI controls that the Stratus supports, take a look at the [Faust documentation](https://faustdoc.grame.fr/manual/syntax/#user-interface-primitives-and-configuration). 
 
 So, there you have it - a Faust DSP file that is ready to compile and use as a Stratus effect. Onto that compilation, then!
+
+# Building and Installing - the EASY way
+There are a few ways that you can advance from this point, but we're going to start with the absolute most straightforward way:
+
+## The ... "do something with my DSP" ... panel in the IDE
+
+I mean this:
+![image](https://github.com/chaosaudio/Dev-Portal/assets/12625370/cc4eda41-ee99-4cbd-8b81-10711352219e)
+
+It's a _bit_ daunting but hopefully, this'll make it clearer:
+
+* *Run* - i.e. make your effect active in the IDE "effect chain" (we'll call it that - there is probably another really technical name). Click on that and, firstly, you'll see this in the DSP tab, bottom center:
+
+  ![image](https://github.com/chaosaudio/Dev-Portal/assets/12625370/5606eb38-36e6-412d-9dbc-195b2bee9066)
+
+  If you do, then you can start the little audio player at the top right part of the IDE:
+  
+  ![image](https://github.com/chaosaudio/Dev-Portal/assets/12625370/b256988e-8cb8-4f21-a2e2-3681146deff1)
+
+  and then change the input values of the knobs to hear your effect's take ... effect. 
+
+  You can drop audio files onto the audio player to use different sounds. Because this is a bass effect, I recorded myself playing a bassline that covered the dynamic ranges I was interested in and then looped that in the audio player to see if what I got was what I expected (no I'm _not_ sharing that audio with you - there is a reason I have a tee-shirt that proclaims me "World's _OKest_ Bass Player"!)
+
+* *Export* - well, that's a bit tough to explain because it's behaviour is a bit weird, to be honest... we'll come back to it.
+* *Share* - basically you get a shareable URL that you can send to collaborators
+* *Upload* - load a DSP file or Faust project from your computer into the IDE
+* *Save* - download your DSP (well, actually, your full project)
+* *Docs* - open a tab on the Faust library docs site
+
+And now the really interesting ones!
+
+* **The "Truck"** - the truck brings up a dialog where you can enter a name for your DSP file, a "Platform", and an "Architecture".
+  
+  If you  expand the "Platform" selection list you will see an impressive number of platforms that the IDE supports - one of which is ... **chaos-stratus**! Select that.
+
+  The "Architecture" selection will then list only one option - **effect-installer** - well, it's pretty obvious what that is!
+
+  You would then click on the **Compile** button, and _then_ on the **Download** button to get your effect installation package downloaded to your computer!
+
+* Finally, back to **Export** - that SEEMS to rerun the compile and export of the latest platform and architecture selected in the "Truck" dialog.
+
+## Installation
+
+Assuming you actually _did_ what it says above, you will now have a zip file somewhere sensible on your computer. The next steps are then straightforward:
+
+* Unzip it somewhere sensible (it's best if that somewhere is a new folder)
+* Bring up a terminal/console window with that "somewhere sensible" as its working directory
+* Plug your Stratus into the computer via USB
+* Run the command `install`
+* Enter the Stratus password when you are prompted for it
+
+Assuming that all went well, your effect is now installed on your Stratus under the UUID that you specified in the `stratusId` metadata item of the DSP file. So you can now access that effect via the mobile app effect UI that bears the same UUID.
+
+If that _didn't_ go well, take a look at the **README.txt** file that is delivered with the installer, which explains more about how the installer works and how to fix common things that might go wrong.
+
+That's the easy way, then. Next we'll cover more flexible but more complex ways to develop and install effects.
